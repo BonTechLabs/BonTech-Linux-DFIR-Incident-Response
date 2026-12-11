@@ -1,0 +1,4 @@
+# Independent DFIR assessment
+In a disposable Ubuntu VM, create or receive a synthetic authentication dataset, an inert modified configuration and a benign loopback service. Without using the guided commands initially, establish a baseline, identify abnormal events, preserve evidence, determine scope and proposed severity, contain the authorized simulation, restore the mock configuration, verify legitimate SSH, build detection tests and produce executive and technical reports. Keep synthetic and real timestamps separate. No actual attacks, real account removal or production changes.
+
+Rubric: preparation 15, detection and correlation 20, containment 15, eradication 10, recovery 15, evidence and custody 10, reporting and risk 15. Require repeatable evidence, actual result counts, explicit limitations and no unsupported causal claims.

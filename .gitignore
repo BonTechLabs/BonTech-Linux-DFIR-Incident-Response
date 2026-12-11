@@ -1,0 +1,22 @@
+# Do not commit private lab artifacts
+baseline/
+backups/
+evidence/
+quarantine/
+logs/
+simulation/
+recovery/
+screenshots/
+*.tar.gz
+*.pem
+*.key
+*.log
+*.sha256
+.env
+reports/final/
+reports/evidence-management/
+reports/timeline/
+reports/impact-assessment/
+reports/response-effectiveness/
+reports/security-hardening/
+reports/lessons-learned/

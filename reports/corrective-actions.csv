@@ -1,0 +1,11 @@
+ID,Recommendation,Priority,Owner,Status
+SH-001,Restrict direct root SSH access,High,IAM Engineer,Open
+SH-002,Protected off-host evidence storage,High,DFIR Engineer,Open
+SH-003,Expand persistence detection,High,Security Engineer,Open
+SH-004,Centralized security logging,High,SOC Engineer,Open
+SH-005,Reliable NTP synchronization,Medium,System Administrator,Open
+SH-006,Continuous file integrity monitoring,Medium,Detection Engineer,Open
+SH-007,Validate firewall enforcement,Medium,Network Security Engineer,Open
+SH-008,Schedule recovery monitoring,Medium,Automation Engineer,Open
+SH-009,Review administrative privileges,Medium,IAM Engineer,Open
+SH-010,Formalize incident response procedures,Medium,IR Manager,Open
