@@ -17,6 +17,19 @@ An end-to-end, evidence-driven Linux incident response exercise covering prepara
 
 [Executive and technical case analysis](reports/case-study.md) · [Evidence verification and limitations](evidence-public/README.md) · [Automation scripts](scripts/README.md) · [Interview preparation](docs/interview-questions.md) · [Architecture](docs/architecture.md)
 
+## Incident response diagrams
+
+Each diagram renders directly on GitHub using Mermaid. The diagrams show the controlled laboratory workflow, including validation gates and the corrective containment investigation.
+
+- [Overall incident response lifecycle](docs/diagrams/00-overall-incident-response-lifecycle.md)
+- [Phase 1 — Preparation](docs/diagrams/01-preparation-diagram.md)
+- [Phase 2 — Detection and analysis](docs/diagrams/02-detection-analysis-diagram.md)
+- [Phase 3 — Containment](docs/diagrams/03-containment-diagram.md)
+- [Phase 4 — Eradication](docs/diagrams/04-eradication-diagram.md)
+- [Phase 5 — Recovery](docs/diagrams/05-recovery-diagram.md)
+- [Phase 6 — Post-incident analysis](docs/diagrams/06-post-incident-analysis-diagram.md)
+- [Master laboratory architecture](docs/diagrams/07-lab-architecture-diagram.md)
+
 ## Results
 
 | Metric | Result |
